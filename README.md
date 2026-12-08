@@ -198,22 +198,22 @@ model = tf.keras.models.load_model(
 ## Contact
 
 
-Sabbir Hossain Durjoy ,
+Sabbir Hossain Durjoy,
 Daffodil International University, Bangladesh
 📧 hossain15-4724@diu.edu.bd
 
-Zadid Al Lisan ,
+Zadid Al Lisan,
 Daffodil International University, Bangladesh
 📧 lisan15-5426@diu.edu.bd
 
-Nusrat Farzana Choudhury ,
+Nusrat Farzana Choudhury,
 Daffodil International University, Bangladesh
 📧 choudhury35-990@diu.edu.bd
 
-Md Rakibul Islam ,
+Md Rakibul Islam,
 Mälardalen University, Sweden
 📧 md.rakibul.islam@mdu.se
 
-Md Alamgir Kabir ,
+Md Alamgir Kabir,
 Daffodil International University, Bangladesh
 📧 kabir.cse@diu.edu.bd
